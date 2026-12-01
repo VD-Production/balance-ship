@@ -523,7 +523,6 @@ h2 { font-size: clamp(2rem, 3.05vw, 3.15rem); font-weight: 670; line-height: 1.0
   text-align: center;
 }
 .contacts h2 { text-wrap: initial; }
-.contacts .eyebrow { margin-block: 0.4rem 0; }
 .contacts address {
   display: flex;
   flex-wrap: wrap;
